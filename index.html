@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meditationsrefleksion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">Meditationsrum</p>
+      <h1>Tag et roligt øjeblik og svar på seks spørgsmål</h1>
+      <p class="intro">
+        Brug siden som en kort refleksion efter meditation. Dine svar bliver gemt lokalt i browseren,
+        så du kan vende tilbage til dem senere på samme enhed.
+      </p>
+    </section>
+
+    <section class="card">
+      <form id="reflection-form" class="form">
+        <label class="question">
+          <span>1. Hvordan føles din krop lige nu?</span>
+          <textarea name="body" rows="3" placeholder="Beskriv spændinger, ro, energi eller noget helt fjerde."></textarea>
+        </label>
+
+        <label class="question">
+          <span>2. Hvilken tanke fyldte mest under meditationen?</span>
+          <textarea name="thought" rows="3" placeholder="Skriv den tanke eller det mønster, du lagde mest mærke til."></textarea>
+        </label>
+
+        <label class="question">
+          <span>3. Hvilken følelse er tydeligst for dig lige nu?</span>
+          <textarea name="feeling" rows="3" placeholder="Det kan være ro, uro, taknemmelighed, tristhed eller noget andet."></textarea>
+        </label>
+
+        <label class="question">
+          <span>4. Hvad vil du gerne give slip på i dag?</span>
+          <textarea name="release" rows="3" placeholder="Skriv en tanke, en bekymring eller en vane, du vil løsne grebet om."></textarea>
+        </label>
+
+        <label class="question">
+          <span>5. Hvad vil du gerne tage med dig videre fra denne stund?</span>
+          <textarea name="carry" rows="3" placeholder="Noter en indsigt, en følelse eller en intention."></textarea>
+        </label>
+
+        <label class="question">
+          <span>6. Hvilket lille, omsorgsfuldt skridt vil du tage bagefter?</span>
+          <textarea name="step" rows="3" placeholder="Vælg noget konkret og venligt, du kan gøre for dig selv i dag."></textarea>
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="primary">Gem refleksion</button>
+          <button type="button" id="clear-button" class="secondary">Ryd svar</button>
+        </div>
+      </form>
+
+      <section class="saved" aria-live="polite">
+        <div class="saved-header">
+          <h2>Din opsummering</h2>
+          <p id="status">Ingen svar gemt endnu.</p>
+        </div>
+        <div id="summary" class="summary empty">
+          Udfyld formularen og tryk på “Gem refleksion” for at se din opsummering her.
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
